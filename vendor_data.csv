@@ -1,0 +1,12 @@
+vendor,category,monthly_cost,sla_compliance,response_time_hours,incidents,customer_impact_score
+KYC Shield,KYC Provider,42000,96,3,4,8
+FastCard Logistics,Card Delivery,58000,88,12,14,7
+CloudCore,Cloud Infrastructure,90000,99,1,2,9
+PayRoute,Payment Processing,75000,93,4,6,8
+FraudEye,Fraud Screening,51000,91,5,9,7
+HelpDeskPro,Customer Support,67000,84,18,20,6
+TravelCover Plus,Insurance Partner,38000,89,10,11,6
+DataVerify,Identity Verification,46000,94,4,5,8
+SecurePay,Payment Processing,82000,87,7,13,7
+IDFlow,KYC Provider,39000,92,5,8,7
+ChatAssist,Customer Support,55000,86,15,18,6
